@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OpenRouter Chat</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <header>
+      <input id="filter" placeholder="Filter models…" />
+      <select id="model"></select>
+      <span id="caps"></span>
+      <button id="clear">New chat</button>
+    </header>
+    <main id="messages"></main>
+    <footer>
+      <div id="previews"></div>
+      <form id="form">
+        <label class="attach" title="Attach images">📎<input id="file" type="file" accept="image/*" multiple hidden /></label>
+        <textarea id="input" rows="2" placeholder="Message… (Enter to send, Shift+Enter for newline)"></textarea>
+        <button id="send" type="submit">Send</button>
+      </form>
+    </footer>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
